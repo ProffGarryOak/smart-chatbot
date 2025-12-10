@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sunset-bg: #FFF7ED;
+  --color-sunset-bg-secondary: #FFEDD5;
+  --color-sunset-orange: #FB923C;
+  --color-sunset-coral: #F97316;
+  --color-sunset-rose: #FDBA74;
+  --color-sunset-pink: #FB7185;
+  --color-sunset-text-primary: #1F2933;
+  --color-sunset-text-secondary: #4B5563;
+}
+
+body {
+  background-color: var(--color-sunset-bg);
+  color: var(--color-sunset-text-primary);
+}
